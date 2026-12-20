@@ -9,13 +9,14 @@ const pages = [
  ['ui','Käyttöliittymä ja UX','M2 4h20v16H2z M2 9h20M9 9v11','Näkymät, navigaatio ja saavutettavuus.'],
  ['visuals','Ilme ja ääni','M3 13v-2a9 9 0 0 1 18 0v2M3 13h4v8H5a2 2 0 0 1-2-2z M21 13h-4v8h2a2 2 0 0 0 2-2z','Absurdia kilpailua täysin vakavalla naamalla.'],
  ['technical','Tekninen suunnittelu','M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18','Alustava ajatus selaimessa pelattavasta versiosta.'],
- ['sources','Deep Research','M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6','Tutkimushavainnot ja lähteet.'],
+ ['sources','Deep Research','M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6','Miksi kaksi järkevää pelaajaa päätyy aina tasapeliin?'],
  ['decisions','Päätösloki','M9 4H4v17h16V4h-5M9 2h6v5H9z M8 14l3 3 5-6','Vahvistetut päätökset ja niiden perustelut.'],
  ['roadmap','Roadmap','M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2z M9 3v15M15 6v15','Oma verkkosivu ja myöhemmin mahdollisesti itch.io.'],
  ['tasks','Kehityksen tilanne','M4 20v-6h3v6z M11 20V9h3v11z M18 20V4h3v16z','Peli on suunnitteluvaiheessa.']
 ];
 const sections = {
  concept: [
+  ['Komediallinen sosiaalinen koe', 'Kumpikin tietää parhaan siirron jo ennen ensimmäistä kierrosta. Pelin vitsi on siinä, että ennemmin tai myöhemmin joku saattaa valita paperisakset ihan vain nähdäkseen, mitä tapahtuu.'],
   ['Yksi pilkku vähemmän', 'Rock, Paper Scissors. Ensimmäinen vaihtoehto on kivi. Toinen on paperisakset. Paperia ei ole, joten kivelle ei löydy voittajaa.'],
   ['Kumpi kyllästyy ensin?', 'Molemmat valitsevat kiven. Tasapeli. Sama uudestaan. Vielä kerran. Tiedät täsmälleen, miten vältät tappion. Kuinka monta tasapeliä jaksat ennen kuin kokeilet saksia?']
  ],
@@ -40,6 +41,11 @@ const sections = {
  ],
  visuals: [
   ['Huippu-urheilun vakavuudella', 'Ilme on minimalistinen ja viimeistelty. Peli suhtautuu kahden kiven väliseen tasapeliin kuin maailman tärkeimpään e-urheilufinaaliin.']
+ ],
+ sources: [
+  ['Miksi kivi on ylivoimainen?', 'Jos vastustaja valitsee kiven, omalla kivellä saat tasapelin ja saksilla häviät. Jos vastustaja valitsee sakset, kivellä voitat ja saksilla päädyt tasapeliin. Kivi antaa siis paremman tuloksen kummassakin tapauksessa.'],
+  ['Ainoa tasapaino', 'Kun voitto on tasapeliä parempi ja tasapeli tappiota parempi, kivi on aina paras siirto. Vain tilanteessa kivi vastaan kivi kumpikaan ei voi parantaa tulostaan vaihtamalla yksin valintaansa. Peliteoriassa tätä kutsutaan Nashin tasapainoksi.'],
+  ['Miksi kukaan valitsisi sakset?', 'Kuvittele, että takana on 30 tasapeliä. Vieläkö haluat välttää tappion, vai kiinnostaisiko jo enemmän nähdä, valitseeko toinenkin sakset? Tästä syntyy pelin sosiaalinen koe.']
  ],
  decisions: [
   ['Kaksi vaihtoehtoa', 'Pelaaja voi valita kiven tai paperisakset. Kivi voittaa sakset kaikissa pelimuodoissa.'],
@@ -67,7 +73,7 @@ function home(){
  return `<section class="hero"><div><small>Pelin alkusuunnitelma</small><h1>Rock,<br>Paper Scissors</h1><a class="cta" href="#gdd">Lue pelisuunnitelma　→</a></div><img src="duel.svg" alt=""></section>
  <section class="summary">
  <div><small>Perusidea</small><h2>Kumpi kyllästyy ensin?</h2>
- <p>Valitse kivi tai paperisakset. Paperia ei ole. Kivi voittaa sakset aina. Kuinka monta tasapeliä kestät ennen kuin vaihdat saksiin?</p>
+ <p>Kivi vai paperisakset? Paperia ei ole. Kivi voittaa sakset aina. Siitä alkaa sosiaalinen koe. Kuinka monta tasapeliä jaksat ennen kuin valitset sakset?</p>
  <a href="#concept">Tutustu pelin ideaan →</a></div>
  <div><small>Alustava toteutus</small><h2>Suoraan selaimeen</h2>
  <p>Ensimmäisen version voisi avata linkistä omalla verkkosivulla ilman asennusta. Myöhemmin peli voisi löytyä myös itch.io:sta.</p>
