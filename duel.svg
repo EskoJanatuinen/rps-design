@@ -3,12 +3,7 @@
 <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#172e2a"/></pattern>
 </defs>
 <g stroke="#172e2a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="#172e2a">
-<path d="M170 58l82-28 45 21 41 130-117 37z"/>
-<g transform="rotate(-17 245 120)">
-<path fill="#fffdf3" d="M179 32h94l31 33v134H179z"/>
-<path fill="#ffb88f" d="M273 32v33h31z"/>
-<path d="M198 80h47m-47 18h85m-85 18h85m-85 18h55m-55 18h69" stroke-width="3"/>
-</g>
+<circle cx="235" cy="128" r="30"/><text x="235" y="136" fill="#fffdf3" stroke="none" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="bold">VS</text>
 <path d="M35 175l28-61 57-23 49 19 41 76-31 32H74z"/>
 <path fill="#ae9ee5" d="M28 166l29-58 57-24 48 20 41 75-31 32H67z"/>
 <path fill="#d2c7fa" d="M28 166l29-58 57-24 48 20-67 28-28 79z"/>
