@@ -101,3 +101,16 @@ h2{margin:22px 0 12px}
 .entries th[scope=row]{font-weight:600}
 .entries h2,.card h3{overflow-wrap:anywhere}
 }
+.summary{row-gap:20px}
+.summary h2{grid-column:1/-1;margin:0;text-wrap:balance;line-height:1.2}
+.summary small{margin-bottom:8px}
+.changes{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;list-style:none;padding:0;margin:0;font-size:14px}
+.changes li{background:#eee7ff;padding:12px 16px;border-radius:10px}
+.changes li:nth-child(2){background:#ffeadc}
+.changes li:last-child{background:#e2f5cd}
+.changes strong{display:block;font-size:22px;letter-spacing:-.7px}
+@media(max-width:760px){
+.changes{grid-template-columns:1fr;gap:6px}
+.changes li{display:flex;align-items:center;padding:9px 10px}
+.changes strong{min-width:65px;font-size:18px}
+}

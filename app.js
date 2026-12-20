@@ -104,12 +104,18 @@ const card = p => `<a class="card" href="#${p[0]}"><span>${icon(p)}</span><i ari
 function home(){
  return `<section class="hero"><div><small>Pelin alkusuunnitelma</small><h1>Rock,<br>Paper Scissors</h1><p class="tagline"><em>One missing comma. <span>(In)finite possibilities.</span></em></p><a class="cta" href="#gdd">Lue pelisuunnitelma　→</a></div><img src="duel.svg" alt=""></section>
  <section class="summary">
- <div><small>Perusidea</small><h2>Kumpi kyllästyy ensin?</h2>
+ <h2>Kivi, paperi, sakset 2.0 – turhat ominaisuudet poistettu.</h2>
+ <div><small>Perusidea</small>
  <p>Kivi, paperi, sakset… Ei kun <strong>kivi, paperisakset.</strong> Yksi pilkku pois, ja kivestä tuli voittamaton. Kuinka monta tasapeliä jaksat ennen kuin valitset sakset?</p>
  <a href="#concept">Tutustu pelin ideaan →</a></div>
- <div><small>Ensimmäisen version tavoite</small><h2>Haasta kaveri linkillä</h2>
+ <div><small>Ensimmäisen version tavoite</small>
  <p>Kaveri avaa linkin puhelimellaan ja pääsee suoraan samaan pelihuoneeseen. Asennusta tai tiliä ei tarvita. Yksinpelissä vastassa on kolme tietokonevastustajaa.</p>
  <a href="#modes">Tutustu pelimuotoihin →</a></div>
+ <ul class="changes" aria-label="Parannukset alkuperäiseen verrattuna">
+ <li><strong>50 %</strong> vähemmän pilkkuja</li>
+ <li><strong>33 %</strong> vähemmän vaihtoehtoja</li>
+ <li><strong>100 %</strong> vähemmän paperia</li>
+ </ul>
  </section>
  <h2>Pelisuunnitelma</h2><section class="grid">${pages.filter(p=>sections[p[0]]).map(card).join('')}</section>`;
 }
