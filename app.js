@@ -105,7 +105,7 @@ function home(){
  return `<section class="hero"><div><small>Pelin alkusuunnitelma</small><h1>Rock,<br>Paper Scissors</h1><p class="tagline"><em>One missing comma. <span>(In)finite possibilities.</span></em></p><a class="cta" href="#gdd">Lue pelisuunnitelma　→</a></div><img src="duel.svg" alt=""></section>
  <section class="summary">
  <div><small>Perusidea</small><h2>Kumpi kyllästyy ensin?</h2>
- <p>Kivi vai paperisakset? Paperia ei ole. Kivi voittaa sakset aina. Siitä alkaa sosiaalinen koe. Kuinka monta tasapeliä jaksat ennen kuin valitset sakset?</p>
+ <p>Kivi, paperi, sakset… Ei kun <strong>kivi, paperisakset.</strong> Yksi pilkku pois, ja kivestä tuli voittamaton. Kuinka monta tasapeliä jaksat ennen kuin valitset sakset?</p>
  <a href="#concept">Tutustu pelin ideaan →</a></div>
  <div><small>Ensimmäisen version tavoite</small><h2>Haasta kaveri linkillä</h2>
  <p>Kaveri avaa linkin puhelimellaan ja pääsee suoraan samaan pelihuoneeseen. Asennusta tai tiliä ei tarvita. Yksinpelissä vastassa on kolme tietokonevastustajaa.</p>
