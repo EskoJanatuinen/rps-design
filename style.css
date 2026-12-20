@@ -1,0 +1,70 @@
+*{box-sizing:border-box}
+:root{--ink:#172e2a;--lime:#d4f58a;--line:#dde2db}
+body{margin:0;color:var(--ink);background:#f7f8f4;font:16px/1.5 Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+button{color:inherit;background:none;border:1px solid #79948c;padding:9px 14px;border-radius:8px;font:inherit}
+:focus-visible{outline:3px solid #e97840;outline-offset:3px}
+#content{outline:none;padding:32px 4.5% 64px;max-width:1320px;margin:auto}
+aside{background:var(--ink);color:#e2ede6;position:fixed;inset:0 auto 0 0;width:254px;padding:27px 16px;display:flex;flex-direction:column;overflow:auto}
+.brand{display:flex;align-items:center;justify-content:space-between;padding:0 12px}
+.brand a{font-size:29px;font-weight:900;letter-spacing:-1px}
+.brand span{color:var(--lime);padding:0 4px}
+#menu{display:none}
+small{display:block;font:bold 11px/1.4 Arial,sans-serif;letter-spacing:1.9px;text-transform:uppercase}
+nav small{margin:29px 14px 10px;color:#a6beb6}
+nav a,.foot{display:flex;align-items:center;gap:12px;padding:11px 13px;font-size:14px;border-radius:8px}
+nav a:hover{background:#304740}
+nav a[aria-current=page]{background:var(--lime);color:var(--ink);font-weight:bold}
+svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.foot{margin-top:auto;padding-top:36px;color:#b1c6be;font-size:13px}
+main{margin-left:254px}
+header{display:flex;align-items:center;justify-content:space-between;padding:0 4.5%;height:72px;background:white;border-bottom:1px solid var(--line);font-size:14px;color:#64756c}
+header b{color:var(--ink)}
+.status{background:#eef6e5;color:#345a37;padding:6px 12px;border-radius:30px;font-size:13px}
+.status:before{content:'';display:inline-block;width:8px;height:8px;background:#56884b;border-radius:100%;margin-right:8px}
+.hero,.intro{background-color:var(--lime);background-image:radial-gradient(#172e2a20 1px,transparent 1px);background-size:16px 16px;border-radius:20px;padding:36px 5%;position:relative}
+.hero img{position:absolute;width:49%;right:3%;height:92%;top:4%}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(38px,4.7vw,72px);line-height:1;letter-spacing:-.06em;margin:15px 0 25px}
+.cta{display:inline-block;color:white;background:var(--ink);border-radius:9px;padding:12px 18px;font-size:14px;font-weight:bold}
+.cta:hover{background:#32554d}
+h2{font-size:23px;letter-spacing:-.8px;margin:32px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:white;border:1px solid var(--line);border-radius:15px;padding:21px;transition:border-color .15s}
+.card:hover{border-color:#638070}
+.card span{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:12px;background:#eee7ff}
+.card:nth-child(2n) span{background:#ffeadc}
+.card:nth-child(3n) span{background:#e2f5cd}
+.card:nth-child(4) span{background:#dff0fa}
+.card:nth-child(5) span{background:#fde4ed}
+.card span svg{width:23px;height:23px}
+i{float:right;font-style:normal;font-size:21px;color:#61776d}
+h3{margin:16px 0 5px;letter-spacing:-.55px;font-size:19px}
+p{color:#57665e;font-size:15px}
+.links{grid-template-columns:repeat(2,1fr)}
+.links h3{display:inline;margin-left:12px}
+.links p{margin-top:12px}
+.intro{margin:24px 0}
+.intro svg{width:36px;height:36px}
+.intro h1{font-size:clamp(31px,4vw,54px);overflow-wrap:anywhere}
+.intro p{color:inherit;font-size:17px}
+ol{padding:0;list-style:decimal-leading-zero inside}
+li{padding:18px;background:white;border:1px solid var(--line);margin:10px 0;border-radius:10px}
+li::marker{color:#577549;font-weight:bold}
+article .cta{margin-top:14px}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(2,1fr)}.hero img{width:43%}.hero{padding:30px 4%}}
+@media(max-width:930px){
+aside{position:relative;width:auto;padding:12px 3%}
+main{margin:0}#menu{display:block}nav,.foot{display:none}.open nav{display:block}
+header{height:56px}#content{padding-top:20px}
+}
+@media(max-width:660px){
+.grid{grid-template-columns:1fr;gap:12px}
+.hero{padding:25px 7% 12px}
+.hero img{position:static;width:85%;height:auto;display:block;margin:10px auto 0}
+h1{font-size:clamp(38px,10vw,54px)}
+header span:first-child{font-size:0}header b{font-size:13px}.status{font-size:11px;padding:5px 8px;white-space:nowrap}
+.card h3{display:inline;margin-left:10px;font-size:17px}
+.card p{margin-top:10px}.card{padding:16px}.card span{width:32px;height:32px}.card span svg{width:19px;height:19px}
+h2{margin:22px 0 12px}
+}
