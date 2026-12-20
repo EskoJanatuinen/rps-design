@@ -71,3 +71,13 @@ h2{margin:22px 0 12px}
 .summary a:hover{text-decoration:underline}
 .entries h2{margin:0 0 6px;font-size:20px}
 .entries:empty{min-height:24vh}
+.summary{display:grid;grid-template-columns:1fr 1fr;gap:6%;margin-top:22px;padding:26px 4%}
+.summary div{display:flex;flex-direction:column;align-items:flex-start}
+.summary small{color:#526b60}
+.summary h2{margin:8px 0}
+.summary p{margin-bottom:14px}
+.summary a{margin-top:auto}
+@media(max-width:760px){
+.summary{grid-template-columns:1fr;gap:22px;padding:22px}
+.summary div+div{border-top:1px solid var(--line);padding-top:22px}
+}
