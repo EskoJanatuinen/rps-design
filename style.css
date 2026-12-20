@@ -89,3 +89,15 @@ h2{margin:22px 0 12px}
 .tagline span{display:inline-block}
 @media(min-width:661px) and (max-width:1300px){.tagline span{display:block}}
 @media(max-width:660px){.tagline{font-size:18px}}
+.entries p a{display:block;width:fit-content;color:#285642;font-weight:bold;text-decoration:underline;text-underline-offset:3px;margin-top:12px}
+.entries table{width:100%;border-collapse:collapse;table-layout:fixed;margin:18px 0 4px;line-height:1.45}
+.entries th,.entries td{text-align:left;padding:12px;overflow-wrap:anywhere;vertical-align:top}
+.entries thead{background:#e6f4ce}
+.entries tbody tr{border-bottom:1px solid var(--line)}
+.entries tbody tr:nth-child(even){background:#f7f8f4}
+@media(max-width:600px){
+.entries table{font-size:14px}
+.entries th,.entries td{padding:9px 5px;hyphens:auto}
+.entries th[scope=row]{font-weight:600}
+.entries h2,.card h3{overflow-wrap:anywhere}
+}
