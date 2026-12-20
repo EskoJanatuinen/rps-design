@@ -18,7 +18,7 @@ const icon = p => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${p[2]}"
 const groups = {0:'Projekti',1:'Suunnittelu',7:'Seuranta'};
 $('nav').innerHTML = pages.map((p,i) => (groups[i] ? `<small>${groups[i]}</small>` : '') +
  `<a href="#${p[0]}">${icon(p)}${p[1]}</a>`).join('');
-const card = p => `<a class="card" href="#${p[0]}"><span>${icon(p)}</span><i aria-hidden="true">↗</i><h3>${p[1]}</h3><p>${p[3]}</p></a>`;
+const card = p => `<a class="card" href="#${p[0]}"><span>${icon(p)}</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19L19 5M6 5h13v13"/></svg></i><h3>${p[1]}</h3><p>${p[3]}</p></a>`;
 function home(){
  return `<section class="hero"><div><small>Suunnitteluportaali</small><h1>Rock, Paper,<br>Scissors</h1><a class="cta" href="#gdd">Avaa pelisuunnitelma　→</a></div><img src="trio.svg" alt=""></section>
  <h2>Suunnittelu</h2><section class="grid">${pages.slice(1,7).map(card).join('')}</section>
